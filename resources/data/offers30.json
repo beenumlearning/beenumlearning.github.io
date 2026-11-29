@@ -1,72 +1,72 @@
 {
   "discount": "30% OFF",
-  "validUntil": "December 1, 2026 9:20 AM PST",
-  "expiresAt": "2026-12-01T09:20:00-07:00",
+  "validUntil": "December 30, 2026 12:03 AM PST",
+  "expiresAt": "2026-12-30T12:03:00-07:00",
   "note": "Coupon codes are applied automatically when you follow the links below. If a code shows as expired on Udemy, it means the offer window has closed — check back on our offers page for the latest one.",
   "courses": [
     {
       "title": "Introduction to Integration in Oracle Integration 3 (OIC 3)",
-      "url": "https://www.udemy.com/course/learn-integration-in-oracleintegration3/?couponCode=382E10522675966E378F",
+      "url": "https://www.udemy.com/course/learn-integration-in-oracleintegration3/?couponCode=EBFBF4E1F2D22EE5D629",
       "tag": "OIC"
     },
     {
       "title": "Introduction to Oracle Visual Builder for Developers: Gen 3",
-      "url": "https://www.udemy.com/course/oracle-vbcs-2024/?couponCode=BF2DB0C4E315207E3B83",
+      "url": "https://www.udemy.com/course/oracle-vbcs-2024/?couponCode=07AFA81FC941B4D91700",
       "tag": "VBCS"
     },
     {
       "title": "Oracle Visual Builder Studio (VB Studio) for VBCS, CI/CD",
-      "url": "https://www.udemy.com/course/oraclevisualbuilderstudio/?couponCode=1A4034FC0F9773DDD410",
+      "url": "https://www.udemy.com/course/oraclevisualbuilderstudio/?couponCode=6BD12706A021A3FD35D1",
       "tag": "VBCS"
     },
     {
       "title": "Introduction to Oracle Process Automation (Gen 3) OPA basics",
-      "url": "https://www.udemy.com/course/intro-to-opa-gen-3/?couponCode=DBB796E85981539F1EDB",
+      "url": "https://www.udemy.com/course/intro-to-opa-gen-3/?couponCode=EF0CE3D544778B8D57BF",
       "tag": "OPA"
     },
     {
       "title": "Oracle Cloud Functions (Python) - Hands-On Learning, OCI",
-      "url": "https://www.udemy.com/course/oci-functions-python/?couponCode=9BB5DE227857C6FA7606",
+      "url": "https://www.udemy.com/course/oci-functions-python/?couponCode=811DD5A34C5EDF2BA46A",
       "tag": "OCI"
     },
     {
       "title": "Basics of Oracle Fusion AppUI and extending Fusion Redwood page",
-      "url": "https://www.udemy.com/course/appui-extend-redwood/?couponCode=3B5AF4448055D8FD3323",
+      "url": "https://www.udemy.com/course/appui-extend-redwood/?couponCode=778B99B7A9210DB9478D",
       "tag": "Fusion"
     },
     {
       "title": "Basics of Oracle Digital Assistant: Get started",
-      "url": "https://www.udemy.com/course/oda-getting-started/?couponCode=06A214C342F0C4B372B7",
+      "url": "https://www.udemy.com/course/oda-getting-started/?couponCode=D710EAF491E9AD0F071C",
       "tag": "ODA"
     },
     {
       "title": "Tips & Tricks for Oracle Integration 3 (OIC 3)",
-      "url": "https://www.udemy.com/course/tipstricks-oracleintegration3/?couponCode=AE9E31D4479AD6EE51A5",
+      "url": "https://www.udemy.com/course/tipstricks-oracleintegration3/?couponCode=5E9DE69D6671F0089375",
       "tag": "OIC"
     },
     {
       "title": "Tips & Tricks for Oracle Visual Builder (VBCS) application",
-      "url": "https://www.udemy.com/course/tips-tricks-for-oracle-visual-builder-vbcs/?couponCode=7F3A3F7BA169E683796F",
+      "url": "https://www.udemy.com/course/tips-tricks-for-oracle-visual-builder-vbcs/?couponCode=362EF8A9733248B0F2FE",
       "tag": "VBCS"
     },
     {
       "title": "Basics of ORDS (Oracle REST Data Services) for VBCS",
-      "url": "https://www.udemy.com/course/learn-ords-for-paas/?couponCode=DDD146CCBF914CE94905",
+      "url": "https://www.udemy.com/course/learn-ords-for-paas/?couponCode=853D89CCC936385FC3EA",
       "tag": "ORDS"
     },
     {
       "title": "Introduction to Oracle Fusion (SaaS) for PaaS Developers",
-      "url": "https://www.udemy.com/course/introduction-to-oracle-saas-for-paas/?couponCode=9773FFF80D4F52EE4B09",
+      "url": "https://www.udemy.com/course/introduction-to-oracle-saas-for-paas/?couponCode=45E22DD245B26FF02C7E",
       "tag": "Fusion"
     },
     {
       "title": "Basics of Oracle APEX for developers",
-      "url": "https://www.udemy.com/course/oracle-apex-intro/?couponCode=968E6A6272B829A8DCD1",
+      "url": "https://www.udemy.com/course/oracle-apex-intro/?couponCode=683862FAF6A41F5ADEBF",
       "tag": "APEX"
     },
     {
-      "title": "Introduction to Oracle Fusion AI Agent Studio for Developers",
-      "url": "https://www.udemy.com/course/fusion-ai-agent-studio/?couponCode=A983E606447C5F0AFA31",
+      "title": "Introduction to Oracle Fusion AI Agent Studio for Developers - 26B",
+      "url": "https://www.udemy.com/course/fusion-ai-agent-studio/?couponCode=22E1977EE68C9E99B374",
       "tag": "AI"
     }
   ]
