@@ -1001,6 +1001,7 @@ main:focus { outline: none; }
 .page-hero .crumbs { margin-bottom: 1.5rem; }
 .ph-body { display: grid; gap: 2rem; align-items: end; }
 @media (min-width: 960px) { .ph-body.has-aside { grid-template-columns: 1.35fr 1fr; } }
+.ph-body.has-aside > :first-child { align-self: start; } /* heading stays put, however tall the side card is */
 
 .about-block { margin-top: var(--section-y); display: grid; gap: 1rem; }
 .about-block h2 { font-size: var(--fs-xl); }
