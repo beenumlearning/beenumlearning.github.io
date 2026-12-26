@@ -107,7 +107,7 @@ p, h1, h2, h3, h4, li { overflow-wrap: break-word; }
   /* Space & shape */
   --gutter: clamp(1rem, 0.6rem + 2vw, 2rem);
   --container: 1200px;
-  --section-y: clamp(3.5rem, 2.5rem + 4vw, 6.5rem);
+  --section-y: clamp(2rem, 1.5rem + 1.5vw, 3rem);
   --r-sm: 8px;
   --r: 12px;
   --r-lg: 18px;
@@ -1460,7 +1460,7 @@ main:focus { outline: none; }
 
 .offers { display: grid; gap: 1.25rem; }
 @media (min-width: 900px) { .offers { grid-template-columns: 1.4fr 1fr; } .offer-main { grid-row: span 2; } }
-.offer-main { display: flex; flex-direction: column; justify-content: space-between; gap: 2rem; padding: clamp(1.5rem, 1rem + 2.5vw, 2.75rem); }
+.offer-main { display: flex; flex-direction: column; justify-content: center; gap: 2rem; padding: clamp(1.5rem, 1rem + 2.5vw, 2.75rem); }
 .om-copy { display: grid; gap: 0.75rem; justify-items: start; }
 .om-pct { display: flex; align-items: flex-start; gap: 0.5rem; line-height: 0.85; margin-top: 0.75rem; }
 .om-pct .gold-text { font-family: var(--font-display); font-weight: 800; font-size: clamp(4.5rem, 3rem + 7vw, 8rem); letter-spacing: -0.06em; padding-right: 0.08em; }
@@ -1854,3 +1854,9 @@ html.theme-vt::view-transition-new(root) { animation: none; mix-blend-mode: norm
 
 /* Home page: smaller gap under the header */
 .hero { padding-top: clamp(1.25rem, 1rem + 1vw, 2rem); }
+
+/* Home offers: compact side cards so both columns match in height */
+@media (min-width: 900px) {
+  .offers .offer-mini .om-icon { display: none; }
+  .offers .offer-mini { padding-block: 1.5rem; }
+}
