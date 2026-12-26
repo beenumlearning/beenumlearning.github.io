@@ -1846,3 +1846,11 @@ html.theme-vt::view-transition-new(root) { animation: none; mix-blend-mode: norm
 .hero-portal { justify-content: center; width: 100%; }
 .hero-portal .i { color: var(--accent-text); }
 @media (max-width: 560px) { .hero-cta-group { width: 100%; } }
+
+/* About page: tighter gaps between sections */
+.about-page .page-hero { padding-bottom: 1.5rem; }
+.about-page .section-tight { padding-block: 1.5rem; }
+.about-page .cta-band, .about-page .support { margin-top: 1.5rem; }
+
+/* Home page: smaller gap under the header */
+.hero { padding-top: clamp(1.25rem, 1rem + 1vw, 2rem); }
