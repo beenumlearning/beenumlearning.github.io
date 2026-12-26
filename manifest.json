@@ -2,7 +2,7 @@
   "id": "/?source=pwa",
   "name": "BEENUM LEARNING",
   "short_name": "BEENUM",
-  "description": "Master Oracle Cloud — AI, OIC, VBCS, OPA, ORDS, Fusion & OCI — hands-on Udemy courses, YouTube playlists, expert consulting, and technical blogs.",
+  "description": "Master Oracle Cloud — AI, OIC, APEX, VBCS, OPA, ORDS, Fusion & OCI — hands-on self-paced courses, YouTube playlists, expert consulting, and technical blogs.",
   "lang": "en",
   "dir": "ltr",
   "start_url": "/?source=pwa",
@@ -59,7 +59,7 @@
       "sizes": "1280x800",
       "type": "image/webp",
       "form_factor": "wide",
-      "label": "Udemy course catalogue with technology filters"
+      "label": "Self-paced course catalogue with technology filters"
     },
     {
       "src": "/resources/screenshots/home-narrow.webp",
@@ -81,7 +81,7 @@
       "name": "Courses",
       "short_name": "Courses",
       "url": "/courses/?source=pwa",
-      "description": "Browse Udemy courses",
+      "description": "Browse self-paced courses",
       "icons": [
         {
           "src": "/resources/logo/icon-192.png",

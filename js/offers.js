@@ -24,11 +24,11 @@
       }
     });
 
-    // Home hero pill: "All Udemy courses · ends Oct 31"
+    // Home hero pill: "Self-paced courses · ends Oct 31"
     document.querySelectorAll('[data-offer-ends]').forEach((el) => {
       if (Number.isNaN(expires)) return;
       el.textContent = expires > Date.now()
-        ? `All Udemy courses · ends ${new Date(expires).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'America/Los_Angeles' })}`
+        ? `Self-paced courses · ends ${new Date(expires).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'America/Los_Angeles' })}`
         : 'New course coupons coming soon';
     });
 

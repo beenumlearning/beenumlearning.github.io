@@ -1463,7 +1463,7 @@ main:focus { outline: none; }
 .offer-main { display: flex; flex-direction: column; justify-content: space-between; gap: 2rem; padding: clamp(1.5rem, 1rem + 2.5vw, 2.75rem); }
 .om-copy { display: grid; gap: 0.75rem; justify-items: start; }
 .om-pct { display: flex; align-items: flex-start; gap: 0.5rem; line-height: 0.85; margin-top: 0.75rem; }
-.om-pct .gold-text { font-family: var(--font-display); font-weight: 800; font-size: clamp(4.5rem, 3rem + 7vw, 8rem); letter-spacing: -0.06em; }
+.om-pct .gold-text { font-family: var(--font-display); font-weight: 800; font-size: clamp(4.5rem, 3rem + 7vw, 8rem); letter-spacing: -0.06em; padding-right: 0.08em; }
 .om-off { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.25rem, 1rem + 1.5vw, 2rem); color: var(--text); margin-top: 0.6rem; }
 .offer-main h3 { font-size: var(--fs-xl); }
 .offer-main p { max-width: 46ch; }
@@ -1551,7 +1551,7 @@ main:focus { outline: none; }
 .promo-card h2 { font-size: var(--fs-lg); }
 .deal-card { justify-items: stretch; }
 .deal-pct { font-family: var(--font-display); font-weight: 700; font-size: 1.25rem; }
-.deal-pct .gold-text { font-size: 3.4rem; letter-spacing: -0.05em; line-height: 1; }
+.deal-pct .gold-text { font-size: 3.4rem; letter-spacing: -0.05em; line-height: 1; padding-right: 0.07em; }
 .deal-card p { font-size: 0.95rem; }
 
 .offer-timer { display: grid; gap: 1rem; padding: clamp(1.5rem, 1rem + 2vw, 2.25rem); justify-items: start; }

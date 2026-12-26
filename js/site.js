@@ -36,7 +36,7 @@ const SITE = {
 
 // Main menu (desktop bar + mobile menu). icon = a name from the ICONS list at the bottom of this file
 const NAV = [
-  { href: '/courses/', label: 'Courses', icon: 'cap', hint: 'Udemy courses' },
+  { href: '/courses/', label: 'Courses', icon: 'cap', hint: 'Self-paced courses' },
   { href: '/videos/', label: 'YouTube', icon: 'youtube', hint: 'Free playlists & members' },
   { href: '/online-training/', label: 'Training', icon: 'users', hint: 'Live & self-paced programs' },
   { href: '/consulting/', label: 'Consulting', icon: 'briefcase', hint: 'Project support' },
@@ -48,7 +48,7 @@ const NAV = [
 // Footer link columns
 const FOOTER_COLUMNS = [
   { title: 'Learn', links: [
-    ['/courses/', 'Udemy courses'],
+    ['/courses/', 'Self-paced courses'],
     ['/videos/', 'YouTube playlists'],
     ['/blog/', 'Blogs & learning paths'],
     ['/offers/', '30% OFF offers'],
