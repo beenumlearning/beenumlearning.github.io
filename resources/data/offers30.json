@@ -1,33 +1,38 @@
 {
   "discount": "30% OFF",
-  "validUntil": "December 30, 2026 12:03 AM PST",
-  "expiresAt": "2026-12-30T12:03:00-07:00",
+  "validUntil": "January 31, 2027 7:45 AM PST",
+  "expiresAt": "2027-01-31T12:07:45-07:00",
   "note": "Coupon codes are applied automatically when you follow the links below. If a code shows as expired on Udemy, it means the offer window has closed — check back on our offers page for the latest one.",
   "courses": [
     {
       "title": "Introduction to Integration in Oracle Integration 3 (OIC 3)",
-      "url": "https://www.udemy.com/course/learn-integration-in-oracleintegration3/?couponCode=EBFBF4E1F2D22EE5D629",
+      "url": "https://www.udemy.com/course/learn-integration-in-oracleintegration3/?couponCode=5D821A550C5583DC14DF",
       "tag": "OIC"
     },
     {
-      "title": "Introduction to Oracle Visual Builder for Developers: Gen 3",
-      "url": "https://www.udemy.com/course/oracle-vbcs-2024/?couponCode=07AFA81FC941B4D91700",
-      "tag": "VBCS"
-    },
-    {
       "title": "Introduction to Oracle Process Automation (Gen 3) OPA basics",
-      "url": "https://www.udemy.com/course/intro-to-opa-gen-3/?couponCode=EF0CE3D544778B8D57BF",
+      "url": "https://www.udemy.com/course/intro-to-opa-gen-3/?couponCode=0F543AB6EF96E1C39B15",
       "tag": "OPA"
     },
     {
+      "title": "Introduction to Oracle Visual Builder for Developers: Gen 3",
+      "url": "https://www.udemy.com/course/oracle-vbcs-2024/?couponCode=FEE69AF3B8D2AFCF1EE5",
+      "tag": "VBCS"
+    },
+    {
       "title": "Tips & Tricks for Oracle Visual Builder (VBCS) application",
-      "url": "https://www.udemy.com/course/tips-tricks-for-oracle-visual-builder-vbcs/?couponCode=362EF8A9733248B0F2FE",
+      "url": "https://www.udemy.com/course/tips-tricks-for-oracle-visual-builder-vbcs/?couponCode=88035A7B15BD57A79F3D",
       "tag": "VBCS"
     },
     {
       "title": "Basics of ORDS (Oracle REST Data Services) for VBCS",
-      "url": "https://www.udemy.com/course/learn-ords-for-paas/?couponCode=853D89CCC936385FC3EA",
+      "url": "https://www.udemy.com/course/learn-ords-for-paas/?couponCode=39AFAE7E170302E4D956",
       "tag": "ORDS"
+    },
+	{
+      "title": "Oracle Fusion AI Agent Studio 27A: Workflows Fundamentals",
+      "url": "https://learn.beenumlearning.com/l/fusion-aiagentstudio-26d",
+      "tag": "AI"
     }
   ]
 }
