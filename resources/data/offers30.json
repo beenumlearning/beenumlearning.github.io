@@ -4,6 +4,11 @@
   "expiresAt": "2027-01-31T12:07:45-07:00",
   "note": "Coupon codes are applied automatically when you follow the links below. If a code shows as expired on Udemy, it means the offer window has closed — check back on our offers page for the latest one.",
   "courses": [
+	  {
+      "title": "Oracle Fusion AI Agent Studio 27A: Workflows Fundamentals",
+      "url": "https://learn.beenumlearning.com/l/fusion-aiagentstudio-26d",
+      "tag": "AI"
+    },
     {
       "title": "Introduction to Integration in Oracle Integration 3 (OIC 3)",
       "url": "https://www.udemy.com/course/learn-integration-in-oracleintegration3/?couponCode=5D821A550C5583DC14DF",
@@ -26,13 +31,13 @@
     },
     {
       "title": "Basics of ORDS (Oracle REST Data Services) for VBCS",
-      "url": "https://www.udemy.com/course/learn-ords-for-paas/?couponCode=39AFAE7E170302E4D956",
+      "url": "https://learn.beenumlearning.com/l/ords",
       "tag": "ORDS"
     },
 	{
-      "title": "Oracle Fusion AI Agent Studio 27A: Workflows Fundamentals",
-      "url": "https://learn.beenumlearning.com/l/fusion-aiagentstudio-26d",
-      "tag": "AI"
+      "title": "Oracle Fusion OTBI for Beginners: Build Reports and Dashboards",
+      "url": "https://learn.beenumlearning.com/l/fusion-otbi",
+      "tag": "OTBI"
     }
   ]
 }
